@@ -1,0 +1,7 @@
+tasks.md
+.venv
+*.egg*
+build/
+*cache*
+*.log
+notebooks/
